@@ -34,4 +34,4 @@ Rarity: White
 
 |Result|Ingredients|Crafting Station|
 |-|-|-|
-|![Coat Rack](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/WoodStaff.png?raw=true)Wood Staff|![Wood](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/df/Wood.png/revision/latest/scale-to-width-down/24?cb=20200516223631&format=original)[Wood](https://terraria.fandom.com/wiki/Woods) (12)|![Work Bench](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/91/Work_Bench.png/revision/latest/scale-to-width-down/32?cb=20200516223653&format=original)[Work Bench](https://terraria.fandom.com/wiki/Work_Benches)|
+|![Wood Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/WoodStaff.png?raw=true)Wood Staff|![Wood](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/df/Wood.png/revision/latest/scale-to-width-down/24?cb=20200516223631&format=original)[Wood](https://terraria.fandom.com/wiki/Woods) (12)|![Work Bench](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/91/Work_Bench.png/revision/latest/scale-to-width-down/32?cb=20200516223653&format=original)[Work Bench](https://terraria.fandom.com/wiki/Work_Benches)|
