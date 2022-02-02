@@ -22,8 +22,6 @@ Type: Weapon
 
 Damage: 30 (Summon)
 
-Knockback
-
 Mana: 10
 
 Use time: 36 (Very Slow)
