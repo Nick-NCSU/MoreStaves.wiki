@@ -9,9 +9,9 @@ Boulder
 
 ![Boulder](https://github.com/Nick-NCSU/MoreStaves/blob/main/Projectiles/StoneMinion.png?raw=true)
 
-Boulder Buff Buff
+Boulder Buff
 
-![Boulder Buff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Buffs/WoodBuff.png?raw=true)
+![Boulder Buff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Buffs/StoneBuff.png?raw=true)
 
 ## Statistics
 Type: Weapon
