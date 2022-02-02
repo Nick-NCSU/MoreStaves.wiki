@@ -1,3 +1,5 @@
+The details of the Pre Hardmode ore staves can be found here. The first 6 are fairly similar with the gold and platinum minions being much different than the others.
+
 <details>
 <summary>Copper Staff</summary>
 
