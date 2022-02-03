@@ -24,5 +24,7 @@
 </details>
 <details open>
 <summary>Modded Staves</summary>
-* [Scourge Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Scourge-Staff)
+<ul>
+<li><a href="https://github.com/Nick-NCSU/MoreStaves/wiki/Scourge-Staff">Scourge Staff</a></li>
+</ul>
 </details>
