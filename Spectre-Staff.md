@@ -18,6 +18,7 @@ Spectre Projectile
 ![Spectre Projectile](https://github.com/Nick-NCSU/MoreStaves/blob/main/Projectiles/SpectreProjectile.png?raw=true)
 
 Spectre Seeking Projectile
+
 ![Spectre Seeking Projectile](https://github.com/Nick-NCSU/MoreStaves/blob/main/Projectiles/SpectreSeekingProjectile.png?raw=true)
 
 ## Statistics
