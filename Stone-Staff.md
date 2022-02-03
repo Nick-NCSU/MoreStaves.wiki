@@ -28,6 +28,8 @@ Buff: Boulder
 
 Buff Tooltip: The boulder will fight for you
 
+Knockback: 5 (Average)
+
 Rarity: White
 
 ## Crafting
