@@ -33,6 +33,8 @@ Buff: Demonite Minion
 
 Buff Tooltip: The demonite minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Blue
 
 ## Crafting
@@ -73,6 +75,8 @@ Tooltip: Summons a crimtane minion to fight for you.
 Buff: Crimtane Minion
 
 Buff Tooltip: The crimtane minion will fight for you
+
+Knockback: 3 (Very Weak)
 
 Rarity: Blue
 
