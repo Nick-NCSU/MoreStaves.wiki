@@ -12,6 +12,7 @@
   * [Platinum Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Shroomite Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Shroomite-Staff)
   * [Silver Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
+  * [Spectre Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Spectre-Staff)
   * [Stone Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Stone-Staff)
   * [Tin Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Tungsten Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
