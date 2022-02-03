@@ -45,6 +45,8 @@ Buff: True Eye of Cthulhu
 
 Buff Tooltip: The True Eye of Cthulhu will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Red
 
 ## Crafting
