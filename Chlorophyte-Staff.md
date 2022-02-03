@@ -30,6 +30,8 @@ Tooltip: Summons a chlorophyte minion to fight for you.
 
 Buff: Chlorophyte Minion
 
+Knockback: 3 (Very Weak)
+
 Buff Tooltip: The chlorophyte minion will fight for you
 
 Rarity: Lime
