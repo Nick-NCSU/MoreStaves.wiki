@@ -1,4 +1,4 @@
-* [Home](https://github.com/Nick-NCSU/MoreStaves/wiki)
+[Home](https://github.com/Nick-NCSU/MoreStaves/wiki)
 <details open>
 <summary>Vanilla Staves</summary>
 * [Chlorophyte Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Chlorophyte-Staff)
