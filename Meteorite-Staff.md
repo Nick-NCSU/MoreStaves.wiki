@@ -28,6 +28,8 @@ Buff: Meteorite Minion
 
 Buff Tooltip: The meteorite minion will fight for you
 
+Knockback: 1 (Extremely Weak)
+
 Rarity: Blue
 
 ## Crafting
