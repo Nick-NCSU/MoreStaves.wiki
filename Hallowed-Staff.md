@@ -28,6 +28,8 @@ Buff: Hallowed Minion
 
 Buff Tooltip: The hallowed minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Pink
 
 ## Crafting
