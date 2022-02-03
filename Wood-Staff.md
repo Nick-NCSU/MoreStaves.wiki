@@ -28,6 +28,8 @@ Buff: Coat Rack
 
 Buff Tooltip: The coat rack will fight for you
 
+Knockback: 5 (Average)
+
 Rarity: White
 
 ## Crafting
