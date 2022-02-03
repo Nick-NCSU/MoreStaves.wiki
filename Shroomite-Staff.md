@@ -32,6 +32,8 @@ Buff: Shroomite Minion
 
 Buff Tooltip: The shroomite minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Yellow
 
 ## Crafting
