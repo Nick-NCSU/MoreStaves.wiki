@@ -1,5 +1,6 @@
 * [Home](https://github.com/Nick-NCSU/MoreStaves/wiki)
-* Vanilla Staves
+<details>
+<summary>Vanilla Staves</summary>
   * [Chlorophyte Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Chlorophyte-Staff)
   * [Copper Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Crimtane Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Evil-Ore-Staves)
@@ -18,5 +19,8 @@
   * [Tin Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Tungsten Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Wood Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Wood-Staff)
-* Modded Staves
+</details>
+<details>
+<summary>Modded Staves</summary>
   * [Scourge Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Scourge-Staff)
+</details>
