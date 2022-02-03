@@ -28,6 +28,8 @@ Buff: Scourge Minion
 
 Buff Tooltip: The scourge minion will fight for you
 
+Knockback: 5 (Average)
+
 Rarity: White
 
 ## Crafting
