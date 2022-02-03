@@ -8,6 +8,7 @@
   * [Hallowed Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Hallowed-Staff)
   * [Iron Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Lead Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
+  * [Luminite Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Luminite-Staff)
   * [Meteorite Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Meteorite-Staff)
   * [Platinum Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Shroomite Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Shroomite-Staff)
