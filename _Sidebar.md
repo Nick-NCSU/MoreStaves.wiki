@@ -19,3 +19,4 @@
   * [Tungsten Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Pre-Hardmode-Ore-Staves)
   * [Wood Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Wood-Staff)
 * Modded Staves
+  * [Scourge Staff](https://github.com/Nick-NCSU/MoreStaves/wiki/Scourge-Staff)
