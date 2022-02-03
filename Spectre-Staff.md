@@ -36,6 +36,8 @@ Buff: Spectre Minion
 
 Buff Tooltip: The spectre minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Yellow
 
 ## Crafting
