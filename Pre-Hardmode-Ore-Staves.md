@@ -37,6 +37,8 @@ Buff: Copper Minion
 
 Buff Tooltip: The copper minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Blue
 
 ## Crafting
@@ -81,6 +83,8 @@ Tooltip: Summons a tin minion to fight for you.
 Buff: Tin Minion
 
 Buff Tooltip: The tin minion will fight for you
+
+Knockback: 3 (Very Weak)
 
 Rarity: Blue
 
@@ -127,6 +131,8 @@ Buff: Iron Minion
 
 Buff Tooltip: The iron minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Blue
 
 ## Crafting
@@ -171,6 +177,8 @@ Tooltip: Summons a lead minion to fight for you.
 Buff: Lead Minion
 
 Buff Tooltip: The lead minion will fight for you
+
+Knockback: 3 (Very Weak)
 
 Rarity: Blue
 
@@ -217,6 +225,8 @@ Buff: Silver Minion
 
 Buff Tooltip: The silver minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Blue
 
 ## Crafting
@@ -261,6 +271,8 @@ Tooltip: Summons a tungsten minion to fight for you.
 Buff: Tungsten Minion
 
 Buff Tooltip: The tungsten minion will fight for you
+
+Knockback: 3 (Very Weak)
 
 Rarity: Blue
 
@@ -307,6 +319,8 @@ Buff: Gold Minion
 
 Buff Tooltip: The gold minion will fight for you
 
+Knockback: 3 (Very Weak)
+
 Rarity: Blue
 
 ## Crafting
@@ -351,6 +365,8 @@ Tooltip: Summons a platinum minion to fight for you.
 Buff: Platinum Minion
 
 Buff Tooltip: The platinum minion will fight for you
+
+Knockback: 3 (Very Weak)
 
 Rarity: Blue
 
