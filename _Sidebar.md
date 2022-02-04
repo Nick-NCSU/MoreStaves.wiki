@@ -25,6 +25,7 @@
 <details open>
 <summary>Modded Staves</summary>
 <ul>
+<li><a href="https://github.com/Nick-NCSU/MoreStaves/wiki/Ascendant-Staff">Ascendant Staff</a></li>
 <li><a href="https://github.com/Nick-NCSU/MoreStaves/wiki/Scourge-Staff">Scourge Staff</a></li>
 </ul>
 </details>
