@@ -80,6 +80,14 @@ Knockback: 3 (Very Weak)
 
 Rarity: Blue
 
+## Inflicts Debuff
+
+Debuff: ![Acid Venom](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8a/Venom.png/revision/latest/scale-to-width-down/32?cb=20170715013433&format=original) [Acid Venom](https://terraria.fandom.com/wiki/Acid_Venom)
+
+Chance: 100%
+
+Duration: 3 seconds
+
 ## Crafting
 
 |Result|Ingredients|Crafting Station|
