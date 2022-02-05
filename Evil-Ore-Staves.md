@@ -37,6 +37,14 @@ Knockback: 3 (Very Weak)
 
 Rarity: Blue
 
+## Inflicts Debuff
+
+Debuff: ![Poisoned](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Poisoned.png/revision/latest/scale-to-width-down/32?cb=20170708221026&format=original) [Poisoned](https://terraria.fandom.com/wiki/Poisoned)
+
+Chance: 100%
+
+Duration: 3 seconds
+
 ## Crafting
 
 |Result|Ingredients|Crafting Station|
