@@ -1,4 +1,4 @@
-The Hallowed Staff is a summon weapon which spawns the Hallowed Minion. The Hallowed Minion will cling onto the opponent and deal contact damage. This minion takes up 1/2 of a minion slot.
+The Hallowed Staff is a summon weapon which spawns the Hallowed Minion. The Hallowed Minion will cling onto the opponent and deal contact damage. This minion takes up 1/2 of a minion slot. Its attacks ignore 20 defense.
 
 ## Images
 Hallowed Staff
