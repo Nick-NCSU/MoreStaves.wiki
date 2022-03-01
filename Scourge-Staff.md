@@ -3,7 +3,7 @@ The Scourge Staff is a summon weapon which spawns the Scourge Minion. The Scourg
 ## Images
 Scourge Staff
 
-![Scourge Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/ScourgeStaff.png?raw=true)
+![Scourge Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/ScourgeStaff.gif?raw=true)
 
 Scourge Minion
 
