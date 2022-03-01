@@ -3,7 +3,7 @@ The Meteorite Staff is a summon weapon which spawns the Meteorite Minion. The Me
 ## Images
 Meteorite Staff
 
-![Meteorite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/MeteoriteStaff.png?raw=true)
+![Meteorite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/MeteoriteStaff.gif?raw=true)
 
 Meteorite Minion
 
