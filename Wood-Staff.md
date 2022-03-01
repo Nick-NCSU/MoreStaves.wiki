@@ -3,7 +3,7 @@ The Wood Staff is a summon weapon which spawns the Coat Rack. The Coat Rack is a
 ## Images
 Wood Staff
 
-![Wood Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/WoodStaff.png?raw=true)
+![Wood Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/WoodStaff.gif?raw=true)
 
 Coat Rack
 
