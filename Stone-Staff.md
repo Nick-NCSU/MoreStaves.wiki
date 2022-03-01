@@ -3,7 +3,7 @@ The Stone Staff is a summon weapon which spawns the Boulder. The Boulder is affe
 ## Images
 Stone Staff
 
-![Stone Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/StoneStaff.png?raw=true)
+![Stone Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/StoneStaff.gif?raw=true)
 
 Boulder
 
