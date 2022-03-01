@@ -3,7 +3,7 @@ The Hallowed Staff is a summon weapon which spawns the Hallowed Minion. The Hall
 ## Images
 Hallowed Staff
 
-![Hallowed Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/HallowedStaff.png?raw=true)
+![Hallowed Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/HallowedStaff.gif?raw=true)
 
 Hallowed Minion
 
