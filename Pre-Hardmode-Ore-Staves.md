@@ -8,7 +8,7 @@ The Copper Staff is a summon weapon which spawns the Copper Minion. The Copper M
 ## Images
 Copper Staff
 
-![Copper Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/CopperStaff.png?raw=true)
+![Copper Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/CopperStaff.gif?raw=true)
 
 Copper Minion
 
@@ -55,7 +55,7 @@ The Tin Staff is a summon weapon which spawns the Tin Minion. The Tin Minion wil
 ## Images
 Tin Staff
 
-![Tin Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/TinStaff.png?raw=true)
+![Tin Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/TinStaff.gif?raw=true)
 
 Tin Minion
 
@@ -102,7 +102,7 @@ The Iron Staff is a summon weapon which spawns the Iron Minion. The Iron Minion 
 ## Images
 Iron Staff
 
-![Iron Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/IronStaff.png?raw=true)
+![Iron Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/IronStaff.gif?raw=true)
 
 Iron Minion
 
@@ -149,7 +149,7 @@ The Lead Staff is a summon weapon which spawns the Lead Minion. The Lead Minion 
 ## Images
 Lead Staff
 
-![Lead Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/LeadStaff.png?raw=true)
+![Lead Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/LeadStaff.gif?raw=true)
 
 Lead Minion
 
@@ -196,7 +196,7 @@ The Silver Staff is a summon weapon which spawns the Silver Minion. The Silver M
 ## Images
 Silver Staff
 
-![Silver Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/SilverStaff.png?raw=true)
+![Silver Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/SilverStaff.gif?raw=true)
 
 Silver Minion
 
@@ -243,7 +243,7 @@ The Tungsten Staff is a summon weapon which spawns the Tungsten Minion. The Tung
 ## Images
 Tungsten Staff
 
-![Tungsten Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/TungstenStaff.png?raw=true)
+![Tungsten Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/TungstenStaff.gif?raw=true)
 
 Tungsten Minion
 
@@ -290,7 +290,7 @@ The Gold Staff is a summon weapon which spawns the Gold Minion. The Gold Minion 
 ## Images
 Gold Staff
 
-![Gold Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/GoldStaff.png?raw=true)
+![Gold Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/GoldStaff.gif?raw=true)
 
 Gold Minion
 
@@ -337,7 +337,7 @@ The Platinum Staff is a summon weapon which spawns the Platinum Minion. The Plat
 ## Images
 Platinum Staff
 
-![Platinum Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/PlatinumStaff.png?raw=true)
+![Platinum Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/PlatinumStaff.gif?raw=true)
 
 Platinum Minion
 
