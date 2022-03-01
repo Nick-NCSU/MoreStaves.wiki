@@ -3,7 +3,7 @@ The Chlorophyte Staff is a summon weapon which spawns the Chlorophyte Minion. Th
 ## Images
 Chlorophyte Staff
 
-![Chlorophyte Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/ChlorophyteStaff.png?raw=true)
+![Chlorophyte Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/ChlorophyteStaff.gif?raw=true)
 
 Chlorophyte Minion
 
