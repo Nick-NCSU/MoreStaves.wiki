@@ -8,7 +8,7 @@ The Demonite Staff is a summon weapon which spawns the Demonite Minion. The Demo
 ## Images
 Demonite Staff
 
-![Demonite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/DemoniteStaff.png?raw=true)
+![Demonite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/DemoniteStaff.gif?raw=true)
 
 Demonite Minion
 
@@ -59,7 +59,7 @@ The Crimtane Staff is a summon weapon which spawns the Crimtane Minion. The Crim
 ## Images
 Crimtane Staff
 
-![Crimtane Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/CrimtaneStaff.png?raw=true)
+![Crimtane Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/CrimtaneStaff.gif?raw=true)
 
 Crimtane Minion
 
