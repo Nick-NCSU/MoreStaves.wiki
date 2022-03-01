@@ -8,7 +8,7 @@ The True Eye of Cthulhu will always circle around the player.
 ## Images
 Luminite Staff
 
-![Luminite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/LuminiteStaff.png?raw=true)
+![Luminite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/LuminiteStaff.gif?raw=true)
 
 True Eye of Cthulhu
 
