@@ -3,7 +3,7 @@ The Spectre Staff is a summon weapon which spawns the Spectre Minion. When the S
 ## Images
 Spectre Staff
 
-![Spectre Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/SpectreStaff.png?raw=true)
+![Spectre Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/SpectreStaff.gif?raw=true)
 
 Spectre Minion
 
