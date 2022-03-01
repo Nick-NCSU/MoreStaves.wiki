@@ -3,7 +3,7 @@ The Shroomite Staff is a summon weapon which spawns the Shroomite Minion. The Sh
 ## Images
 Shroomite Staff
 
-![Shroomite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/ShroomiteStaff.png?raw=true)
+![Shroomite Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/ShroomiteStaff.gif?raw=true)
 
 Shroomite Minion
 
