@@ -3,7 +3,7 @@ The Ascendant Staff is a summon weapon which spawns the Cluster Bombs. The Clust
 ## Images
 Ascendant Staff
 
-![Ascendant Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/Items/AscendantStaff.png?raw=true)
+![Ascendant Staff](https://github.com/Nick-NCSU/MoreStaves/blob/main/img/AscendantStaff.gif?raw=true)
 
 Cluster Bombs Minion
 
